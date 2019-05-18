@@ -89,15 +89,41 @@ phorous@tensor ~/G/new_project> ls
 myfile
 ```
 
+### cp (Copy file or directory)
+Example (Copy a file):
+```
+phorous@tensor ~/G/new_project> cp myfile myfile_copy
+phorous@tensor ~/G/new_project> ls
+myfile  myfile_copy
+```
+
+Example (Copy a directory aka recursive copy):
+```
+phorous@tensor ~/G/new_project> cd ..
+phorous@tensor ~/Git> cp -r new_project/ new_project_copy
+phorous@tensor ~/Git> ls
+```
+
+### mv (Move file or directory)
+Note: `mv` does not require a `-r` flag when working with directories.
+
+Example:
+```
+phorous@tensor ~/Git> mv new_project_copy/ new_project_copy_renamed
+phorous@tensor ~/Git> ls
+docker-neo4j/  KerasToTensorRT/  new_project/  new_project_copy_renamed/
+```
+
 ### rm (Remove file or directory)
 Example (Remove File):
 ```
+phorous@tensor ~/Git> cd new_project
 phorous@tensor ~/G/new_project> rm myfile
 phorous@tensor ~/G/new_project> ls
-phorous@tensor ~/G/new_project> 
+myfile_copy
 ```
 
-Example (Remove Directory):
+Example (Remove directory aka recursive removal):
 ```
 phorous@tensor ~/G/new_project> cd ..
 phorous@tensor ~/Git> rm -r new_project/
