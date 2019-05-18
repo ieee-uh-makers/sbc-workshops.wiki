@@ -2,7 +2,7 @@
 * Have access to a Linux system, either with a keyboard/mouse via [[Remote Access]] with SSH
 * Open a terminal
 
-### man (Open the manual for a command)
+### `man` (Open the manual for a command)
 One of the most important commands in Linux that documents how a command works and what arguments / flags it accepts. Use the arrows to scroll. When you are done reading the manual, press `SHIFT+Q` or `:q`
 
 Example: `man pwd`
