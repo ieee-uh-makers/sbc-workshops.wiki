@@ -96,7 +96,7 @@ myfile
 ```
 
 ### `nano` (Text Editor)
-Opens a file in `nano`, and easy to use text editor. When you are done editing a file, press `CTRL+X` and then either `y` or `n` depending on whether you wish to save or not.
+Opens a file in `nano`, an easy to use text editor. When you are done editing a file, press `CTRL+X` and then either `y` or `n` depending on whether you wish to save or not.
 
 Example: `nano myfile`
 
