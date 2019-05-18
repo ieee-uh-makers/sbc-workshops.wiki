@@ -140,3 +140,6 @@ phorous@tensor ~/Git> exit
 Connection to __.__.__.__ closed.
 carroll@Carrolls-MacBook-Pro ~> 
 ```
+
+### reboot (Reboots the computer)
+Note: you must run this command with root (aka administrative) permissions in order for this to work. Usually that means doing a `sudo reboot`, or doing `su` followed by a `reboot`.
