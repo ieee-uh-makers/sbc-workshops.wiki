@@ -128,5 +128,5 @@ Example (Remove directory aka recursive removal):
 phorous@tensor ~/G/new_project> cd ..
 phorous@tensor ~/Git> rm -r new_project/
 phorous@tensor ~/Git> ls
-docker-neo4j/  KerasToTensorRT/
+docker-neo4j/  KerasToTensorRT/  new_project_copy_renamed/
 ```
