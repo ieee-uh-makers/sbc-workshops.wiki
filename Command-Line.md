@@ -95,7 +95,7 @@ phorous@tensor ~/G/new_project> ls
 myfile
 ```
 
-### nano (Text Editor)
+### `nano` (Text Editor)
 Opens a file in `nano`, and easy to use text editor. When you are done editing a file, press `CTRL+X` and then either `y` or `n` depending on whether you wish to save or not.
 
 ### `cp` (Copy file or directory)
