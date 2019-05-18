@@ -15,9 +15,9 @@ phorous@tensor ~> pwd
 ```
 
 ### ls (List Directory)
-Lists files and directories (aka folders) in the current directory. Before we can do anything in our current directory, its useful to know what files or directories we can interact with. Files that end with a / are directories. A common practice is to use the flags "-lh" after the command to display useful information about the files.
+Lists files and directories (aka folders) in the current directory. Before we can do anything in our current directory, its useful to know what files or directories we can interact with. Files that end with a / are directories. A common practice is to use the flags `-lh` after the command to display useful information about the files.
 
-Example:
+Example (Listing the current directory):
 ```
 phorous@tensor ~> ls -lh
 4.0K drwxrwxr-x 23 phorous phorous 4.0K Dec  5 11:38 anaconda3/
@@ -42,9 +42,27 @@ phorous@tensor ~> ls -lh
 4.0K drwxrwxr-x  4 phorous phorous 4.0K Mar 16 09:00 workspace/
 ```
 
-### cd (Change Directory)
-Change directory or folder. Say we want to open our "Music" folder:
+Example (Listing a different directory):
 ```
-phorous@tensor ~> cd Music/
-phorous@tensor ~/Music> 
+phorous@tensor ~> ls -lh Git
+total 8.0K
+drwxrwxr-x 7 phorous phorous 4.0K Dec  9 10:43 docker-neo4j/
+drwxrwxr-x 4 phorous phorous 4.0K Apr  7 22:05 KerasToTensorRT/
+```
+
+### cd (Change Directory)
+Change directory or folder. Say we want to open our "Git" directory to interact with the files there:
+```
+phorous@tensor ~> cd Git/
+phorous@tensor ~/Git> 
+```
+
+### mkdir (Make Directory)
+Create a new directory (folder).
+
+Example:
+```
+phorous@tensor ~/Git> mkdir new_project
+phorous@tensor ~/Git> ls
+docker-neo4j/  KerasToTensorRT/  new_project/
 ```
