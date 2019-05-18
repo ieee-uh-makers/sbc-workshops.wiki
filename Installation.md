@@ -12,10 +12,10 @@ One of the best ways to get started experimenting with Linux is to install it in
 1. Download the [Jetson Nano SD Card Image][nanosd]
 2. Download and install [Etcher][etcher]
 3. Insert a Micro SD card into your computer, and use Etcher to write the image to the SD card. You may need a USB SD card adapter for this step.
-4. Insert the micro SD card into the Raspberry Pi
-5. Connect the Raspberry Pi to a keyboard, mouse, and monitor. 
-6. Connect the power to the Raspberry Pi
-7. Follow the installation process
+4. Insert the micro SD card into the Jetson Nano
+5. Connect a keyboard, mouse, and monitor. 
+6. Connect the power to the Jetson Nano
+7. Follow the installation process on the screen when prompted
 
 ## Installation for RaspberryPi
 
@@ -23,9 +23,9 @@ One of the best ways to get started experimenting with Linux is to install it in
 2. Download and install [Etcher][etcher]
 3. Insert a Micro SD card into your computer, and use Etcher to write the image to the SD card. You may need a USB SD card adapter for this step.
 4. Insert the micro SD card into the Raspberry Pi
-5. Connect the Raspberry Pi to a keyboard, mouse, and monitor. 
+5. Connect a keyboard, mouse, and monitor. 
 6. Connect the power to the Raspberry Pi
-7. Follow the installation process
+7. Follow the installation process on the screen when prompted
 
 [etcher]: https://www.balena.io/etcher/
 [virtualbox]: https://www.virtualbox.org/
