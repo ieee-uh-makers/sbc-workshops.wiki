@@ -131,6 +131,36 @@ phorous@tensor ~/Git> ls
 docker-neo4j/  KerasToTensorRT/  new_project_copy_renamed/
 ```
 
+### cat (Prints a file to the screen)
+Example:
+```
+phorous@tensor ~> cat /proc/cpuinfo 
+processor	: 0
+vendor_id	: GenuineIntel
+cpu family	: 6
+model		: 58
+model name	: Intel(R) Core(TM) i7-3770K CPU @ 3.50GHz
+stepping	: 9
+microcode	: 0x20
+cpu MHz		: 1604.766
+cache size	: 8192 KB
+physical id	: 0
+siblings	: 8
+core id		: 0
+cpu cores	: 4
+apicid		: 0
+initial apicid	: 0
+fpu		: yes
+fpu_exception	: yes
+cpuid level	: 13
+wp		: yes
+flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow vnmi flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts flush_l1d
+bugs		: cpu_meltdown spectre_v1 spectre_v2 spec_store_bypass l1tf
+...
+```
+
+There are many more useful things you can check this way, such as the current system memory info at `/proc/meminfo`.
+
 ### exit (Ends the current session)
 This will close your terminal or log you out of ssh.
 
@@ -143,3 +173,7 @@ carroll@Carrolls-MacBook-Pro ~>
 
 ### reboot (Reboots the computer)
 Note: you must run this command with root (aka administrative) permissions in order for this to work. Usually that means doing a `sudo reboot`, or doing `su` followed by a `reboot`.
+
+### dmesg (Prints useful information for debugging drivers / hardware issues)
+
+### mount (Shows all mounted filesystems)
