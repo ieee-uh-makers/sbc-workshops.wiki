@@ -17,11 +17,11 @@
 * [[Encapsulation (Classes and Objects)]]
 * [[Installing and Using Libraries]]
 * [[Remote Python Development for Embedded]]
-* [[Numerical Computing with NumPy]]
-* [[Data Visualization with matplotlib]]
 
 ## Machine Learning
 
+* [[Numerical Computing with NumPy]]
+* [[Data Visualization with matplotlib]]
 * [[What is Machine Learning?]]
 * [[Neural Networks]]
 * [[Convolutional Neural Networks]]
