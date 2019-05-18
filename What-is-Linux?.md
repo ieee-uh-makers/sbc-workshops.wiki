@@ -1,8 +1,8 @@
 Today Linux is everywhere:
 * All Android phones
+* Servers in the cloud
 * Smart TVs
 * Car Entertainment Systems
-* Servers in the “cloud”
 
 But what is it? Linux and the software ecosystem that revolves around it is an operating system, much like Windows or macOS. It is free and open source software, meaning that anyone can download it and make changes to its source code.
 
