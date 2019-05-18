@@ -1,1 +1,9 @@
 Variables represent different types of data that programs process. A variable could be a number, some text, a list of variables.
+
+## Types of Variables
+* bool - True or False
+* int - integers such as -2, -1, 0, 1, 2
+* float - 3.14, 1.619, etc
+* str - String, "Hello, World!", "3.14", "ABCD1234!@#$", "MOM GET THE CAMERA!!!!111"
+* list - An ordered set of variables, can have mixed types. Example: [0, 1, 2, 3, True, "Blue"]
+* dict - Key->value pairs. For example, this could be a mapping from integers to strings representing the numbers such as {0: 'zero', 1: 'one', 2: 'two', 3: 'three'}
