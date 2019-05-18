@@ -57,6 +57,18 @@ phorous@tensor ~> cd Git/
 phorous@tensor ~/Git> 
 ```
 
+Example (Change to previous directory):
+```
+phorous@tensor ~/Git> cd ..
+phorous@tensor ~> 
+```
+
+Example (Change to home directory):
+```
+phorous@tensor ~/Git> cd
+phorous@tensor ~> 
+```
+
 ### mkdir (Make Directory)
 Create a new directory (folder).
 
@@ -65,4 +77,30 @@ Example:
 phorous@tensor ~/Git> mkdir new_project
 phorous@tensor ~/Git> ls
 docker-neo4j/  KerasToTensorRT/  new_project/
+phorous@tensor ~/Git> cd new_project
+phorous@tensor ~/G/new_project> 
+```
+
+### touch (Create a new file)
+Example:
+```
+phorous@tensor ~/G/new_project> touch myfile
+phorous@tensor ~/G/new_project> ls
+myfile
+```
+
+### rm (Remove file or directory)
+Example (Remove File):
+```
+phorous@tensor ~/G/new_project> rm myfile
+phorous@tensor ~/G/new_project> ls
+phorous@tensor ~/G/new_project> 
+```
+
+Example (Remove Directory):
+```
+phorous@tensor ~/G/new_project> cd ..
+phorous@tensor ~/Git> rm -r new_project/
+phorous@tensor ~/Git> ls
+docker-neo4j/  KerasToTensorRT/
 ```
