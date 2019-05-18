@@ -15,31 +15,31 @@ phorous@tensor ~> pwd
 ```
 
 ### ls (List Directory)
-Lists files and directories (aka folders) in the current directory. Before we can do anything in our current directory, its useful to know what files or directories we can interact with. Files that end with a / are directories.
+Lists files and directories (aka folders) in the current directory. Before we can do anything in our current directory, its useful to know what files or directories we can interact with. Files that end with a / are directories. A common practice is to use the flags "-lh" after the command to display useful information about the files.
 
 Example:
 ```
-phorous@tensor ~> ls
-anaconda3/
-Desktop/
-Docker/
-Documents/
-Downloads/
-Git/
-keras-mobile-detectnet/
-libcudnn7_7.5.0.56-1+cuda10.0_amd64.deb
-libcudnn7-dev_7.5.0.56-1+cuda10.0_amd64.deb
-Mount/
-Music/
-nvidia/
-nv-tensorrt-repo-ubuntu1804-cuda10.0-trt5.0.2.6-ga-20181009_1-1_amd64.deb
-Old/
-Pictures/
-Public/
-Templates/
-Untitled.ipynb
-Videos/
-workspace/
+phorous@tensor ~> ls -lh
+4.0K drwxrwxr-x 23 phorous phorous 4.0K Dec  5 11:38 anaconda3/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Desktop/
+4.0K drwxrwxr-x  2 phorous phorous 4.0K Feb 20 21:13 Docker/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Documents/
+4.0K drwxr-xr-x  3 phorous phorous 4.0K Mar 20 19:24 Downloads/
+4.0K drwxrwxr-x  4 phorous phorous 4.0K Apr  7 22:04 Git/
+ 20K drwxrwxr-x  6 phorous phorous  20K Apr 28 14:45 keras-mobile-detectnet/
+145M -rw-r--r--  1 phorous phorous 145M Apr  7 13:57 libcudnn7_7.5.0.56-1+cuda10.0_amd64.deb
+134M -rw-r--r--  1 phorous phorous 134M Apr  7 13:57 libcudnn7-dev_7.5.0.56-1+cuda10.0_amd64.deb
+4.0K drwxrwxr-x  4 phorous phorous 4.0K Jan  1 19:20 Mount/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Music/
+4.0K drwxrwxr-x  3 phorous phorous 4.0K Mar 20 19:24 nvidia/
+797M -rw-r--r--  1 phorous phorous 797M Apr  7 14:04 nv-tensorrt-repo-ubuntu1804-cuda10.0-trt5.0.2.6-ga-20181009_1-1_amd64.deb
+4.0K drwxr-xr-x  4 phorous phorous 4.0K Mar 20 19:20 Old/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Pictures/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Public/
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Templates/
+ 24K -rw-rw-r--  1 phorous phorous  22K Apr  7 23:26 Untitled.ipynb
+4.0K drwxr-xr-x  2 phorous phorous 4.0K Nov 13  2018 Videos/
+4.0K drwxrwxr-x  4 phorous phorous 4.0K Mar 16 09:00 workspace/
 ```
 
 ### cd (Change Directory)
