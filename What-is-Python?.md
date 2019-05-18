@@ -1,4 +1,4 @@
-[Python][python] is a general purpose, easy to learn programming language. It is also open source and runs on a variety of operating systems including Windows, Linux, and macOS.
+[Python][python] is a general purpose, easy to learn programming language. It is also open source and runs on a variety of operating systems including Windows, Linux, and macOS. Pythons coding syntax leads itself to human understandable code. Its "Hello World" only takes a single line of code: `print("Hello, World!")`
 
 One of the primary reasons for its current popularity is the massive ecosystem packages extending its functionality. Here are a few examples:
 
