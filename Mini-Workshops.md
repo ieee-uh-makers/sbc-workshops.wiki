@@ -20,9 +20,16 @@
 
 ## Machine Learning
 
+### Intro
+
 * [[Numerical Computing with NumPy]]
 * [[Data Visualization with matplotlib]]
 * [[What is Machine Learning?]]
+* [[Classification]]
+* [[Regression]]
+
+### Advanced
+
 * [[Neural Networks]]
 * [[Convolutional Neural Networks]]
 
