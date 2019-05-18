@@ -1,8 +1,4 @@
-## Arduino
-
-* TODO
-
-## Embedded Linux
+## Linux
 
 * [[What is Linux?]]
 * [[Installation]]
@@ -12,6 +8,7 @@
 
 ## Python
 
+* [[What is Python?]]
 * [[Variables and Types]]
 * [[Conditional Statements]]
 * [[Lists and Dictionaries]]
