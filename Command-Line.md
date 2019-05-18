@@ -172,6 +172,9 @@ There are many more useful things you can check this way, such as the current sy
 
 
 ## System Commands
+### `sudo` (Execute a command with administrative permissions)
+Example: `sudo reboot`
+
 ### `exit` (Ends the current session)
 This will close your terminal or log you out of ssh.
 
