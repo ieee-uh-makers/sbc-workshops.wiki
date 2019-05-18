@@ -35,7 +35,7 @@
 * [[Required Skills Review]]
 * [[Navigating with the Jetbot]]
 
-### Project: End-to-End Deep Learning: Obstacle Avoidance
+### End-to-End Deep Learning: Obstacle Avoidance
 
 * [[Data Collection]]
 * [[Neural Network Model Creation]]
