@@ -130,3 +130,13 @@ phorous@tensor ~/Git> rm -r new_project/
 phorous@tensor ~/Git> ls
 docker-neo4j/  KerasToTensorRT/  new_project_copy_renamed/
 ```
+
+### exit (Ends the current session)
+This will close your terminal or log you out of ssh.
+
+Example:
+```
+phorous@tensor ~/Git> exit
+Connection to __.__.__.__ closed.
+carroll@Carrolls-MacBook-Pro ~> 
+```
