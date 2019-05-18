@@ -1,0 +1,1 @@
+Variables represent different types of data that programs process. A variable could be a number, some text, a list of variables.
