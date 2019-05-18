@@ -4,6 +4,7 @@
 
 ## Embedded Linux
 
+* [[What is Linux?]]
 * [[Installation]]
 * [[Command Line]]
 * [[Network Configuration]]
