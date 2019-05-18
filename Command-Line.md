@@ -2,6 +2,11 @@
 * Have access to a Linux system, either with a keyboard/mouse via [[Remote Access]] with SSH
 * Open a terminal
 
+### man (Open the manual for a command)
+One of the most important commands in Linux that documents how a command works and what arguments / flags it accepts. Use the arrows to scroll. When you are done reading the manual, press `SHIFT+Q` or `:q`
+
+Example: `man pwd`
+
 ## Navigation
 One of the most important basic tasks command line is used for is navigating the file system.
 
@@ -69,6 +74,7 @@ phorous@tensor ~/Git> cd
 phorous@tensor ~> 
 ```
 
+## File / Directory Manipulation
 ### mkdir (Make Directory)
 Create a new directory (folder).
 
@@ -161,6 +167,8 @@ bugs		: cpu_meltdown spectre_v1 spectre_v2 spec_store_bypass l1tf
 
 There are many more useful things you can check this way, such as the current system memory info at `/proc/meminfo`.
 
+
+## System Commands
 ### exit (Ends the current session)
 This will close your terminal or log you out of ssh.
 
@@ -177,3 +185,4 @@ Note: you must run this command with root (aka administrative) permissions in or
 ### dmesg (Prints useful information for debugging drivers / hardware issues)
 
 ### mount (Shows all mounted filesystems)
+This command will show all mounted hard drives / solid state disks / sd cards, usb drives and the corresponding device and mount point in the filesystem
