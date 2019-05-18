@@ -23,3 +23,4 @@ else:
     print("a is not equal ")
 ``` 
 
+This results in `a = 0` being printed. Try setting a to values other than zero and observing which statement ends up being executed.
