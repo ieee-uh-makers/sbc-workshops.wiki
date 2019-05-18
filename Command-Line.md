@@ -10,7 +10,7 @@ Example: `man pwd`
 ## Navigation
 One of the most important basic tasks command line is used for is navigating the file system.
 
-### pwd (Print Working Directory)
+### `pwd` (Print Working Directory)
 Prints the directory you are currently located in. If you just opened a new terminal or logged in via SSH, this will be your home directory, located at `/home/username`.
 
 Example:
@@ -19,7 +19,7 @@ phorous@tensor ~> pwd
 /home/phorous
 ```
 
-### ls (List Directory)
+### `ls` (List Directory)
 Lists files and directories (aka folders) in the current directory. Before we can do anything in our current directory, its useful to know what files or directories we can interact with. Files that end with a / are directories. A common practice is to use the flags `-lh` after the command to display useful information about the files.
 
 Example (Listing the current directory):
@@ -55,7 +55,7 @@ drwxrwxr-x 7 phorous phorous 4.0K Dec  9 10:43 docker-neo4j/
 drwxrwxr-x 4 phorous phorous 4.0K Apr  7 22:05 KerasToTensorRT/
 ```
 
-### cd (Change Directory)
+### `cd` (Change Directory)
 Change directory or folder. Say we want to open our "Git" directory to interact with the files there:
 ```
 phorous@tensor ~> cd Git/
@@ -75,7 +75,7 @@ phorous@tensor ~>
 ```
 
 ## File / Directory Manipulation
-### mkdir (Make Directory)
+### `mkdir` (Make Directory)
 Create a new directory (folder).
 
 Example:
@@ -87,7 +87,7 @@ phorous@tensor ~/Git> cd new_project
 phorous@tensor ~/G/new_project> 
 ```
 
-### touch (Create a new file)
+### `touch` (Create a new file)
 Example:
 ```
 phorous@tensor ~/G/new_project> touch myfile
@@ -95,7 +95,10 @@ phorous@tensor ~/G/new_project> ls
 myfile
 ```
 
-### cp (Copy file or directory)
+### nano (Text Editor)
+Opens a file in `nano`, and easy to use text editor. When you are done editing a file, press `CTRL+X` and then either `y` or `n` depending on whether you wish to save or not.
+
+### `cp` (Copy file or directory)
 Example (Copy a file):
 ```
 phorous@tensor ~/G/new_project> cp myfile myfile_copy
@@ -110,7 +113,7 @@ phorous@tensor ~/Git> cp -r new_project/ new_project_copy
 phorous@tensor ~/Git> ls
 ```
 
-### mv (Move file or directory)
+### `mv` (Move file or directory)
 Note: `mv` does not require a `-r` flag when working with directories.
 
 Example:
@@ -120,7 +123,7 @@ phorous@tensor ~/Git> ls
 docker-neo4j/  KerasToTensorRT/  new_project/  new_project_copy_renamed/
 ```
 
-### rm (Remove file or directory)
+### `rm` (Remove file or directory)
 Example (Remove File):
 ```
 phorous@tensor ~/Git> cd new_project
@@ -137,7 +140,7 @@ phorous@tensor ~/Git> ls
 docker-neo4j/  KerasToTensorRT/  new_project_copy_renamed/
 ```
 
-### cat (Prints a file to the screen)
+### `cat` (Prints a file to the screen)
 Example:
 ```
 phorous@tensor ~> cat /proc/cpuinfo 
@@ -169,7 +172,7 @@ There are many more useful things you can check this way, such as the current sy
 
 
 ## System Commands
-### exit (Ends the current session)
+### `exit` (Ends the current session)
 This will close your terminal or log you out of ssh.
 
 Example:
@@ -179,10 +182,10 @@ Connection to __.__.__.__ closed.
 carroll@Carrolls-MacBook-Pro ~> 
 ```
 
-### reboot (Reboots the computer)
+### `reboot` (Reboots the computer)
 Note: you must run this command with root (aka administrative) permissions in order for this to work. Usually that means doing a `sudo reboot`, or doing `su` followed by a `reboot`.
 
-### dmesg (Prints useful information for debugging drivers / hardware issues)
+### `dmesg` (Prints useful information for debugging drivers / hardware issues)
 
-### mount (Shows all mounted filesystems)
+### `mount` (Shows all mounted filesystems)
 This command will show all mounted hard drives / solid state disks / sd cards, usb drives and the corresponding device and mount point in the filesystem
