@@ -21,3 +21,7 @@ a_dict = {"red": (255, 0, 0), "blue": (0, 255, 0), "green": (0, 0, 255)}
 ```
 
 ## Printing Variables
+`print(a_bool)` prints `True`
+`print(a_list)` prints `[0, 1, 2, 3, 4, 5]`
+`print(a_list[2])` prints `3`
+`print(a_dict["red"])` prints `(255, 0, 0)`
