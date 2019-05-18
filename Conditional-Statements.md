@@ -23,7 +23,17 @@ else:
     print("a is not equal ")
 ``` 
 
-This results in `a = 0` being printed. Try setting a to values other than zero and observing which statement ends up being executed. Note that we could also use the not equals operator to modify the expression logic: `!=`.
+This results in `a = 0` being printed. Try setting a to values other than zero and observing which statement ends up being executed. 
+
+Note that we could also use the not equals operator to modify the expression logic: `!=`:
+
+```
+a = 10
+if a != 0:
+    print("a != 0")
+```
+
+This results in `a != 0` being printed.
 
 ## Inequalities
 Next lets consider an example where values can be expressed as an inequality:
