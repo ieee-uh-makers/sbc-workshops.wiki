@@ -116,4 +116,4 @@ Here we return the new total items sold to the caller. The caller looks like thi
 new_total_sold = track_sale('coffee', 5, initial_total_sold)
 ```
 
-`new_total_sold` takes on the value of `current_total_sold` returned from the function `track_sale`. `'coffee'`, `5`, and `initial_total_sold` are the arguments we pass into the function which map to the names defined by the function in the same order.
+`new_total_sold` takes on the value of `current_total_sold` returned from the function `track_sale`. `'coffee'`, `5`, and `initial_total_sold` are the arguments we pass into the function which map to the names defined by the function in the same order. Functions are a useful way of letting us express repeated sequences of code in a compact way. An additional benefit of this is only having to modify one part of the code to change how every call to it behaves.
