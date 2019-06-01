@@ -43,3 +43,11 @@ print(a_list)
 print(len(a_list))
 # Prints: 6
 ```
+
+We can also combine two lists using `.extend`:
+
+```python
+a_list.extend([-1, -2, -3, -4, -5])
+print(a_list)
+# Prints: [5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5]
+```
