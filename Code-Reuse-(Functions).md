@@ -76,3 +76,44 @@ new_total_sold = track_sale('coffee', 5, initial_total_sold)
 new_total_sold = track_sale('espresso', 3, new_total_sold)
 new_total_sold = track_sale('quiche', 5, new_total_sold)
 ```
+
+This outputs:
+
+```
+Initial Total: 92
+Sold 5 coffee!
+New Total: 97
+Sold 3 espresso!
+New Total: 100
+Sold 5 quiche!
+New Total: 105
+```
+
+There is a lot to unpack here, so lets take it line by line. First lets focus on the function header:
+
+```python
+def track_sale(product, quantity, current_total_sold):
+```
+
+The def keyword tells python we want to create a function named track_sale, which take the arguments (inputs) product, quantity, and current_total_sold.
+
+```python
+    print("Sold %d %s!" % (quantity, product))
+    items[product] += quantity
+    current_total_sold += quantity
+    print("New Total: %d" % current_total_sold)
+```
+
+This simply takes the arguments passed to the function and does does things with them using normal python code.
+
+```python
+    return current_total_sold
+```
+
+Here we return the new total items sold to the caller. The caller looks like this:
+
+```python
+new_total_sold = track_sale('coffee', 5, initial_total_sold)
+```
+
+`new_total_sold` takes on the value of `current_total_sold` returned from the function `track_sale`. 
