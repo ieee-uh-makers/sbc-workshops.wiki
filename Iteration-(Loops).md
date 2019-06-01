@@ -46,7 +46,7 @@ print(total_sold)
 # Prints: 92
 ```
 
-This is called a for loop in python. Its not only limited to lists either! Lets take a look at doing the same thing with a dictionary:
+This is called a *for loop* in python. Its not only limited to lists either! Lets take a look at doing the same thing with a dictionary:
 
 ```python
 items = {'coffee': 5,
