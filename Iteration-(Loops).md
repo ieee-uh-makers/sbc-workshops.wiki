@@ -45,4 +45,40 @@ print(total_sold)
 # Prints: 92
 ```
 
-This is called a for loop in python. Its not only limited to lists either! Lets take a look at doing the same thing with a dictionary.
+This is called a for loop in python. Its not only limited to lists either! Lets take a look at doing the same thing with a dictionary:
+
+```python
+items = {'coffee': 5,
+         'cappuccino': 10,
+         'latte': 3,
+         'americano': 4,
+         'espresso': 20,
+         'flat_white': 2,
+         'frappe': 29,
+         'quiche': 6,
+         'crescent': 4,
+         'turkey_bacon_muffin': 9}
+
+total_sold = 0
+for name in items:
+    print("Sold %d %s" % (items[name], name))
+    total_sold = total_sold + items[name]
+print("Total: %d" % total_sold)
+```
+
+This outputs the following:
+```
+Sold 5 coffee
+Sold 10 cappuccino
+Sold 3 latte
+Sold 4 americano
+Sold 20 espresso
+Sold 2 flat_white
+Sold 29 frappe
+Sold 6 quiche
+Sold 4 crescent
+Sold 9 turkey_bacon_muffin
+Total: 92
+```
+
+The advantage of using the dictionary is it explicitly assigns a number sold to the item, whereas the list you have to remember which index belongs to which item.
