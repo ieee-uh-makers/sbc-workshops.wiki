@@ -126,3 +126,34 @@ while keep_looping:
         keep_looping = False
 print("Outside Loop: %d" % counter)
 ```
+
+Once again, the output is:
+
+```
+Inside Loop: 0
+Inside Loop: 1
+Inside Loop: 2
+Inside Loop: 3
+Inside Loop: 4
+Inside Loop: 5
+Inside Loop: 6
+Inside Loop: 7
+Inside Loop: 8
+Inside Loop: 9
+Outside Loop: 10
+```
+
+Sometimes it's helpful to exit a loop before the condition is met. Python provides a `break` statement for this:
+
+```python
+counter = 0
+while True:
+    # Line of code
+    print("Inside Loop: %d" % counter)
+    counter = counter + 1
+    if counter >= 10:
+        break
+print("Outside Loop: %d" % counter)
+```
+
+This has the same output as the two loops above. Clearly there are many different ways to express a loop, and the method you choose should be based on the nature of the specific problem.
