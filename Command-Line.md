@@ -205,3 +205,15 @@ devfs on /dev (devfs, local, nobrowse)
 map -hosts on /net (autofs, nosuid, automounted, nobrowse)
 map auto_home on /home (autofs, automounted, nobrowse)
 ```
+
+### `df` (Display free disk space)
+
+```
+carroll@Carrolls-MacBook-Pro ~> df -h
+Filesystem      Size   Used  Avail Capacity iused               ifree %iused  Mounted on
+/dev/disk1s1   932Gi  557Gi  373Gi    60% 2923545 9223372036851852262    0%   /
+devfs          189Ki  189Ki    0Bi   100%     652                   0  100%   /dev
+/dev/disk1s4   932Gi  1.0Gi  373Gi     1%       1 9223372036854775806    0%   /private/var/vm
+map -hosts       0Bi    0Bi    0Bi   100%       0                   0  100%   /net
+map auto_home    0Bi    0Bi    0Bi   100%       0                   0  100%   /home
+```
