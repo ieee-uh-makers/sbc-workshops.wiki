@@ -51,3 +51,15 @@ a_list.extend([-1, -2, -3, -4, -5])
 print(a_list)
 # Prints: [5, 4, 3, 2, 1, 0, -1, -2, -3, -4, -5]
 ```
+
+## Dictionaries
+In simplest terms, a dictionary maps one thing to another. For instance we could map English words to Spanish:
+
+```python
+translate = {'one': 'uno', 'two': 'dos', 'three': 'tres'}
+print(translate['one'])
+# Prints 'uno'
+
+print(len(translate))
+# Prints 3
+```
