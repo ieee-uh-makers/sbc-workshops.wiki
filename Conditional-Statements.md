@@ -1,6 +1,6 @@
 Condition statements are ways to only execute statements when a certain condition holds. The most common example is the if statement: 
 
-```
+```python
 a = True
 if a:
     print("a is True!")
@@ -11,7 +11,7 @@ This results in `a is True` being printed. Try setting a to False and running th
 
 The next example shows how we can handle variables with more possible values than just `True` or `False`:
 
-```
+```python
 a = 0
 if a == 0:
     print("a = 0")
@@ -27,7 +27,7 @@ This results in `a = 0` being printed. Try setting a to values other than zero a
 
 Note that we could also use the not equals operator to modify the expression logic: `!=`:
 
-```
+```python
 a = 10
 if a != 0:
     print("a != 0")
@@ -38,7 +38,7 @@ This results in `a != 0` being printed.
 ## Inequalities
 Next lets consider an example where values can be expressed as an inequality:
 
-```
+```python
 a = 1.5
 if 1 < a < 2:
     print("a is between 1 and 2")
@@ -50,7 +50,7 @@ This results in `a is between 1 and 2` being printed.
 
 We can also express this as two different inequalities if we want to know whether a is less than 1 or greater than 0:
 
-```
+```python
 a = 1.5
 if 1 < a:
     print("a is greater than 1")
@@ -65,7 +65,7 @@ This results in `a is between 1 and 2` being printed.
 ## Compound Conditionals
 Python lets us connect multiple conditionals together in the same statement:
 
-```
+```python
 a = 1.5
 b = 2
 c = 3.5
@@ -80,7 +80,7 @@ This results in `The above expression is equivalent to True` being printed.
 
 Expressions in python are evaluated left to right:
 
-```
+```python
 a = 1.5
 b = 100
 c = 3.5
@@ -95,7 +95,7 @@ This results in `The above expression is equivalent to False` being printed, and
 
 When dealing with both and & or operations, expressions can be grouped with parenthesis to affect the evaluation:
 
-```
+```python
 a = True
 b = False
 c = True
