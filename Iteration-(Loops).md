@@ -113,5 +113,16 @@ Inside Loop: 9
 Outside Loop: 10
 ```
 
-As you can see, while counter was less than 10 we remained in the loop, and once it reached ten the loop ended.
+As you can see, while counter was less than 10 we remained in the loop, and once it reached ten the loop ended. We can also use a True / False condition for the loop:
 
+```python
+counter = 0
+keep_looping = True
+while keep_looping:
+    print("Inside Loop: %d" % counter)
+    counter = counter + 1
+    
+    if counter >= 10:
+        keep_looping = False
+print("Outside Loop: %d" % counter)
+```
