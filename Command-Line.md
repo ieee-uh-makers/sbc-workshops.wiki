@@ -198,6 +198,7 @@ This command will show all mounted hard drives / solid state disks / sd cards, u
 Heres example output from a Mac (MacOS is related to Linux and shares many of the same commands):
 
 ```
+carroll@Carrolls-MacBook-Pro ~> mount
 /dev/disk1s1 on / (apfs, local, journaled)
 devfs on /dev (devfs, local, nobrowse)
 /dev/disk1s4 on /private/var/vm (apfs, local, noexec, journaled, noatime, nobrowse)
