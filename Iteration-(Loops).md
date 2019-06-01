@@ -2,16 +2,18 @@ Do not repeat yourself. In software development, following this principal almost
 
 A coffee shop keeps track of how many sales they have made of each of their 10 beverages:
 
-1. Coffee
-2. Cappuccino
-3. Latte
-4. Americano
-5. Espresso
-6. Flat White
-7. Frappe
-8. Quiche
-9. Crescent
-10. Turkey Bacon Muffin
+| item                | sold |
+|---------------------|------|
+| coffee              | 5    |
+| cappuccino          | 10   |
+| latte               | 3    |
+| americano           | 4    |
+| espresso            | 20   |
+| flat_white          | 2    |
+| frappe              | 29   |
+| quiche              | 6    |
+| crescent            | 4    |
+| turkey_bacon_muffin | 9    |
 
 Say we want find the total number of products sold. First, lets take a look at how this would be done without looping:
 
