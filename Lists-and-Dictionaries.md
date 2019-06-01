@@ -63,3 +63,9 @@ print(translate['one'])
 print(len(translate))
 # Prints: 3
 ```
+
+Dictionaries can contains lists, and even dictionaries within them:
+
+```python
+robot = {'sensors': ['camera', 'encoders', 'proximity'], 'actuators': {'arms': ['left', 'right'], 'motors': ['left', 'right']}
+```
