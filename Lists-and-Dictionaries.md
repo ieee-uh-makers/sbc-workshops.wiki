@@ -20,6 +20,8 @@ To access an element of a list, we use the index operator:
 
 ```python
 name_2 = names[1]
+print(name_2)
+# Prints: "Erin"
 ```
 
 Keep in mind that indexes in python are zero based, so the second element of the list is index one, and the first element of the list index zero.
