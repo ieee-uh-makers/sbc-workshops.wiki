@@ -67,5 +67,6 @@ print(len(translate))
 Dictionaries can contains lists, and even dictionaries within them:
 
 ```python
-robot = {'sensors': ['camera', 'encoders', 'proximity'], 'actuators': {'arms': ['left', 'right'], 'motors': ['left', 'right']}
+robot = {'sensors': ['camera', 'encoders', 'proximity'], 
+         'actuators': {'arms': ['left', 'right'], 'motors': ['left', 'right']}
 ```
