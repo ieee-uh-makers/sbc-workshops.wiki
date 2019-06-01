@@ -10,7 +10,7 @@ Variables represent different types of data that programs process. A variable co
 * `dict` - Key value pairs. For example, this could be a mapping from integers to strings representing the numbers such as `{0: 'zero', 1: 'one', 2: 'two', 3: 'three'}`. To get the string representation of the number zero, we could do `name_of_dict[0]`
 
 ## Assigning a Variable
-```
+```python
 a_bool = True
 an_int = 5
 a_float = 3.14
