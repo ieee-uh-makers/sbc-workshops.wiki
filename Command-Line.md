@@ -194,3 +194,13 @@ Note: you must run this command with root (aka administrative) permissions in or
 
 ### `mount` (Shows all mounted filesystems)
 This command will show all mounted hard drives / solid state disks / sd cards, usb drives and the corresponding device and mount point in the filesystem
+
+Heres example output from a Mac (MacOS is related to Linux and shares many of the same commands):
+
+```
+/dev/disk1s1 on / (apfs, local, journaled)
+devfs on /dev (devfs, local, nobrowse)
+/dev/disk1s4 on /private/var/vm (apfs, local, noexec, journaled, noatime, nobrowse)
+map -hosts on /net (autofs, nosuid, automounted, nobrowse)
+map auto_home on /home (autofs, automounted, nobrowse)
+```
