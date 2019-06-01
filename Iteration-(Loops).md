@@ -36,6 +36,7 @@ print(total_sold)
 
 Wow, that was really annoying. Thankfully with iteration and lists this is a trivial problem to solve. Lets create a list with the number of items sold for each item, and then use iteration to solve the problem.
 
+## For Loop
 ```python
 items = [5, 10, 3, 4, 20, 2, 29, 6, 4, 9]
 total_sold = 0
@@ -82,3 +83,35 @@ Total: 92
 ```
 
 The advantage of using the dictionary is it explicitly assigns a number sold to the item, whereas the list you have to remember which index belongs to which item.
+
+## While Loop
+Let's take a look at a style of looping that is familiar to most people who have taken an intro to programming class: the while loop!
+
+The main idea of a while loop is to continue looping until some condition is not satisfied. Say we wanted to run some line of code 10 times:
+
+```python
+counter = 0
+while counter < 10:
+    # Line of code
+    print("Inside Loop: %d" % counter)
+    counter = counter + 1
+print("Outside Loop: %d" % counter)
+```
+
+This outputs:
+```
+Inside Loop: 0
+Inside Loop: 1
+Inside Loop: 2
+Inside Loop: 3
+Inside Loop: 4
+Inside Loop: 5
+Inside Loop: 6
+Inside Loop: 7
+Inside Loop: 8
+Inside Loop: 9
+Outside Loop: 10
+```
+
+As you can see, while counter was less than 10 we remained in the loop, and once it reached ten the loop ended.
+
