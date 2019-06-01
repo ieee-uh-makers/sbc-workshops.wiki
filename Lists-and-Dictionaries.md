@@ -75,3 +75,5 @@ robot = {'sensors': ['camera', 'encoders', 'proximity'],
 print(robot['actuators']['arms'])
 # Prints: ['left', 'right']
 ```
+
+Dictionaries are one of the most effective ways to organize the storing and passive of information in python.
