@@ -58,8 +58,8 @@ In simplest terms, a dictionary maps one thing to another. For instance we could
 ```python
 translate = {'one': 'uno', 'two': 'dos', 'three': 'tres'}
 print(translate['one'])
-# Prints 'uno'
+# Prints: 'uno'
 
 print(len(translate))
-# Prints 3
+# Prints: 3
 ```
