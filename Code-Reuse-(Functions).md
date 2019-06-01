@@ -129,3 +129,29 @@ def warning():
 warning()
 ```
 
+Functions can also have default arguments which unless specified by the caller take on a particular value.
+
+```python
+def warning(failure="SYSTEM"):
+    print("!!!!!!!!!!!!!!!!!!!!!!!")
+    print("%s FAILURE DETECTED" % failure)
+    print("!!!!!!!!!!!!!!!!!!!!!!!")
+    
+warning()
+warning("MEMORY")
+warning(failure="PROCESSOR")
+```
+
+This prints out:
+
+```
+!!!!!!!!!!!!!!!!!!!!!!!
+SYSTEM FAILURE DETECTED
+!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!
+MEMORY FAILURE DETECTED
+!!!!!!!!!!!!!!!!!!!!!!!
+!!!!!!!!!!!!!!!!!!!!!!!
+PROCESSOR FAILURE DETECTED
+!!!!!!!!!!!!!!!!!!!!!!!
+```
