@@ -23,3 +23,23 @@ name_2 = names[1]
 ```
 
 Keep in mind that indexes in python are zero based, so the second element of the list is index one, and the first element of the list index zero.
+
+Lists are not static objects, we can change their order or insert and remove items from them.
+
+```python
+a_list = [0, 1, 2, 3]
+a_list.append(4)
+print(a_list)
+# Prints: [0, 1, 2, 3, 4]
+
+a_list.reverse()
+print(a_list)
+# Prints: [4, 3, 2, 1, 0]
+
+a_list.insert(0, 5)
+print(a_list)
+# Prints: [5, 4, 3, 2, 1, 0]
+
+print(len(a_list))
+# Prints: 6
+```
