@@ -116,4 +116,4 @@ Here we return the new total items sold to the caller. The caller looks like thi
 new_total_sold = track_sale('coffee', 5, initial_total_sold)
 ```
 
-`new_total_sold` takes on the value of `current_total_sold` returned from the function `track_sale`. 
+`new_total_sold` takes on the value of `current_total_sold` returned from the function `track_sale`. `'coffee'`, `5`, and `initial_total_sold` are the arguments we pass into the function which map to the names defined by the function in the same order.
